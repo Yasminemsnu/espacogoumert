@@ -1,6 +1,6 @@
 // IMPORTANTE: substitua pelo WhatsApp do responsável, com código do país e DDD.
-// Exemplo de formato: 5531999999999 (somente números).
-const WHATSAPP_NUMBER = "SEU_NUMERO_AQUI";
+// Exemplo de formato: 5531991188480 (somente números).
+const WHATSAPP_NUMBER = "5531991188480";
 const message = encodeURIComponent("Olá! Conheci o Espaço Gourmet pelo site e gostaria de consultar a disponibilidade para uma data.");
 
 document.querySelectorAll(".whatsapp-link").forEach(link => {
