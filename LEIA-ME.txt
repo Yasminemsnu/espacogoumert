@@ -1,0 +1,22 @@
+ESPAÇO GOURMET — SITE
+
+ARQUIVOS
+- index.html: conteúdo e estrutura do site.
+- style.css: identidade visual e layout responsivo.
+- script.js: menu, galeria e botão do WhatsApp.
+- assets/: fotos reais enviadas para o projeto.
+
+ANTES DE PUBLICAR
+1. Abra o arquivo script.js.
+2. Troque SEU_NUMERO_AQUI pelo WhatsApp do responsável, com código do Brasil e DDD, somente números.
+   Exemplo de formato: 5531999999999
+3. Confira endereço, preços, regras e comodidades.
+4. Abra index.html no navegador para visualizar.
+
+PUBLICAÇÃO GRATUITA NO NETLIFY
+1. Acesse https://app.netlify.com/drop
+2. Arraste a pasta espaco-gourmet-site (ou envie os arquivos dela).
+3. O Netlify gera um endereço público.
+4. Coloque esse endereço na bio do Instagram.
+
+Observação: este projeto é uma primeira versão. O link do WhatsApp ficará funcional depois de inserir o número correto no script.js.
