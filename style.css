@@ -3,14 +3,9 @@
 @media(max-width:420px){.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.gallery{grid-auto-rows:130px}.feature-card{padding:22px 17px}.price-cards{grid-template-columns:1fr}.price-foot{grid-column:span 1}.hero{min-height:590px}}
 
 
-.btn-whatsapp {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.btn-whatsapp img {
-    width: 24px;
-    height: 24px;
+.floating-whatsapp img {
+    width: 32px;
+    height: 32px;
     object-fit: contain;
+    display: block;
 }
