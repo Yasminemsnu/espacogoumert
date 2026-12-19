@@ -3,9 +3,19 @@
 @media(max-width:420px){.hero-actions{align-items:flex-start;flex-direction:column;gap:18px}.gallery{grid-auto-rows:130px}.feature-card{padding:22px 17px}.price-cards{grid-template-columns:1fr}.price-foot{grid-column:span 1}.hero{min-height:590px}}
 
 
+/* Bolinha flutuante do WhatsApp */
+.floating-whatsapp {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Símbolo do WhatsApp */
 .floating-whatsapp img {
-    width: 32px;
-    height: 32px;
+    width: 43px;
+    height: 42px;
     object-fit: contain;
-    display: block;
 }
