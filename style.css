@@ -18,4 +18,6 @@
     width: 43px;
     height: 42px;
     object-fit: contain;
+    display: block;
+    object-position: contain;
 }
